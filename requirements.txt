@@ -1,0 +1,11 @@
+torch
+torchvision
+segmentation-models-pytorch
+opencv-python
+numpy
+pillow
+albumentations
+matplotlib
+scikit-learn
+loguru
+reportlab

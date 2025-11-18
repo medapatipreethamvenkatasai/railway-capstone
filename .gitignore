@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data / large outputs (keep small demo only)
+data/raw/
+data/processed/
+data/reports/
+data/agent_logs.log
+data/incidents.jsonl
+data/pending_approvals.jsonl
+
+# Models (we advise using Git LFS if committing large model)
+models/*.pth
+
+# Ignore credentials
+*.key
+*.pem
+.env
